@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Zhihao Ma | Personal Homepage</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --accent: #2563eb;
+      --accent-soft: #e0ecff;
+      --text-main: #111827;
+      --text-muted: #6b7280;
+      --border: #e5e7eb;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text-main);
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .page {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 24px;
+    }
+    .name-block h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+    .name-block p {
+      margin: 4px 0 0;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+    .contact span::before {
+      content: "• ";
+      margin-right: 2px;
+    }
+    .layout {
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(0, 1.2fr);
+      gap: 20px;
+    }
+    @media (max-width: 800px) {
+      .layout {
+        grid-template-columns: 1fr;
+      }
+    }
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 18px 20px;
+      border: 1px solid var(--border);
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.04);
+      margin-bottom: 16px;
+    }
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 1.1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .card h2 span.right-label {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      font-weight: normal;
+    }
+    .card p {
+      margin: 6px 0;
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+    .section-title {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+    ul {
+      margin: 6px 0;
+      padding-left: 18px;
+    }
+    li {
+      font-size: 0.9rem;
+      margin-bottom: 3px;
+    }
+    .pill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 6px;
+    }
+    .pill {
+      font-size: 0.78rem;
+      padding: 4px 8px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(37, 99, 235, 0.15);
+      white-space: nowrap;
+    }
+    footer {
+      margin-top: 28px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <div class="name-block">
+      <h1>Zhihao Ma</h1>
+      <p>PhD Candidate in Engineering · CPR Control \& Sensor Systems</p>
+    </div>
+    <div class="contact">
+      <span>London, United Kingdom</span>
+      <span><a href="mailto:mzh020528@gmail.com">mzh020528@gmail.com</a></span>
+      <span>+44 (0)7421 726082</span>
+      <span><a href="https://www.linkedin.com/in/zhihao-ma-22b2662b3/" target="_blank" rel="noopener">LinkedIn</a></span>
+      <!-- 如果以后有 GitHub，可以加：
+      <span><a href="https://github.com/你的用户名" target="_blank" rel="noopener">GitHub</a></span>
+      -->
+    </div>
+  </header>
+
+  <div class="layout">
+    <!-- 左侧：主要内容 -->
+    <div>
+
+      <div class="card">
+        <div class="section-title">About</div>
+        <p>
+          I am a PhD candidate in Engineering at Queen Mary University of London, working on control strategies and sensor
+          integration for cardiopulmonary resuscitation (CPR) systems. My background is in robotics, embedded systems and
+          control, with experience in legged locomotion, bio-inspired CPG control and neuromorphic computing.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="section-title">Research & Experience</div>
+
+        <h2>PhD Researcher – CPR Control and Sensors
+          <span class="right-label">Queen Mary University of London · 2025 – present</span>
+        </h2>
+        <p>
+          Control algorithms and sensing for high-quality cardiopulmonary resuscitation.
+        </p>
+        <ul>
+          <li>Design control strategies for accurate and consistent chest compressions under varying patient conditions.</li>
+          <li>Integrate force, motion and other physiological sensors to provide real-time CPR quality feedback.</li>
+          <li>Build embedded prototypes and data-processing pipelines in Python and MATLAB.</li>
+        </ul>
+
+        <h2>Research Intern – Leg Control for Quadruped Robot (TQbot)
+          <span class="right-label">University of York · 2024</span>
+        </h2>
+        <p>
+          Leg control for a tensegrity-spine quadruped robot capable of adapting to different terrains and gaits.
+        </p>
+        <ul>
+          <li>Implemented and tuned CPG-based oscillators for walking and running gaits.</li>
+          <li>Generated behaviours such as turning, lateral walking, standing and jumping via CPG parameter variations.</li>
+          <li>Performed gait analysis and parameter studies using Python on Linux-based systems.</li>
+        </ul>
+
+        <h2>Research Intern – CPG Locomotion for Robofish AUV
+          <span class="right-label">University of York · 2023</span>
+        </h2>
+        <p>
+          Bio-inspired underwater locomotion and embedded systems.
+        </p>
+        <ul>
+          <li>Implemented CPG-based control to achieve smooth, eel-like underwater swimming.</li>
+          <li>Redesigned hardware using STM32 and ESP32, including PCB redesign and testing.</li>
+          <li>Integrated GNSS RTK for precise positioning near the water surface.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="section-title">Education</div>
+
+        <h2>PhD in Engineering
+          <span class="right-label">Queen Mary University of London · 2025 – present</span>
+        </h2>
+        <p>School of Engineering and Materials Science. Research in CPR control and sensor systems.</p>
+
+        <h2>MEng Electronic Engineering
+          <span class="right-label">University of York · 2021 – 2025</span>
+        </h2>
+        <p>
+          School of Physics, Engineering and Technology. Final Year Project: Spiking Neural Networks and Neuromorphic Computing.
+        </p>
+        <ul>
+          <li>Implemented small-scale SNNs and explored STDP, reinforcement learning and Tempotron-like rules.</li>
+          <li>Applied SNNs to neural coding and bio-inspired control of simulated agents.</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- 右侧：技能等 -->
+    <div>
+
+      <div class="card">
+        <div class="section-title">Technical Skills</div>
+        <p><strong>Programming</strong></p>
+        <div class="pill-list">
+          <span class="pill">Python</span>
+          <span class="pill">C/C++</span>
+          <span class="pill">MATLAB</span>
+          <span class="pill">VHDL</span>
+          <span class="pill">Java</span>
+        </div>
+
+        <p><strong>Embedded & Tools</strong></p>
+        <div class="pill-list">
+          <span class="pill">STM32</span>
+          <span class="pill">ESP32</span>
+          <span class="pill">Arduino</span>
+          <span class="pill">KiCad</span>
+          <span class="pill">MATLAB/Simulink</span>
+          <span class="pill">Git</span>
+          <span class="pill">Linux</span>
+          <span class="pill">Windows</span>
+        </div>
+
+        <p><strong>Sensors & Hardware</strong></p>
+        <div class="pill-list">
+          <span class="pill">Force sensors</span>
+          <span class="pill">Pressure sensors</span>
+          <span class="pill">IMUs</span>
+          <span class="pill">Ultrasonic / IR</span>
+          <span class="pill">Motor / servo control</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section-title">Selected Modules (MEng)</div>
+        <p>
+          Analogue Electronics · Signals and Systems · Digital Design with HDL · Communications and Control ·
+          Robotics Design and Construction · Digital Signal Processing · Systems Programming for ARM · Advanced Control ·
+          Machine Learning and Computational Intelligence.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="section-title">Interests</div>
+        <div class="pill-list">
+          <span class="pill">CPR control</span>
+          <span class="pill">Medical devices</span>
+          <span class="pill">Robotics</span>
+          <span class="pill">Legged locomotion</span>
+          <span class="pill">Neuromorphic computing</span>
+          <span class="pill">Sensor fusion</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>
+    © <span id="year"></span> Zhihao Ma. Built with GitHub Pages.
+  </footer>
+</div>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
